@@ -1,0 +1,7 @@
+config_importexport_fields:
+    references:
+        # Channel carries UniqueEntity over (name, organization),
+        # so two organizations may hold a channel of the same name
+        oro_google_tag_manager.integration:
+            entity: Oro\Bundle\IntegrationBundle\Entity\Channel
+            key: name
